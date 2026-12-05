@@ -1,0 +1,1081 @@
+aid: xquik-api
+name: Xquik
+description: Xquik is an independent third-party X data and automation platform. It provides public data reads, connected-account write actions,
+  monitoring, signed webhooks, exports, hosted MCP servers, OAuth 2.1, API keys, SDKs in eight languages, a CLI, Agent Skills, and an OpenAPI 3.1 contract. Not
+  affiliated with X Corp.
+url: https://xquik.com/apis.yml
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+accessModel:
+  pricing: paid
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Paid
+  confidence: high
+  source:
+  - plans
+  - authentication
+  - scopes
+  - rate-limits
+  - security
+  - sandbox
+  generated: '2026-12-04'
+  method: derived
+image: https://xquik.com/logo-square.png
+created: '2026-04-14'
+modified: '2026-12-03'
+specificationVersion: '0.23'
+x-docs-platform: mintlify
+x-docs-platform-confidence: medium
+x-docs-platform-checked: 2026-10-17
+tags:
+- Social Media Data
+- X / Twitter
+- Social Listening
+- Data Extraction
+- Automation
+- Webhook
+- MCP
+- Developer API
+- A2A
+tags_raw:
+- social media data
+- X / Twitter
+- social listening
+- data extraction
+- automation
+- webhooks
+- MCP
+- developer API
+- A2A
+maintainers:
+- FN: Xquik
+  email: support@xquik.com
+  url: https://xquik.com/en
+common:
+- type: Spectral
+  url: rules/xquik-rules.yml
+- type: Spectral
+  url: rules/xquik-api-rules.yml
+- type: JSONLD
+  url: json-ld/xquik-context.jsonld
+- type: JSONLD
+  url: json-ld/xquik-api-context.jsonld
+- type: Vocabulary
+  url: vocabulary/xquik-api-vocabulary.yml
+- type: DataModel
+  url: data-model/xquik-api-data-model.yml
+- type: Conventions
+  url: conventions/xquik-api-conventions.yml
+- type: StatusPage
+  url: https://xquik.com/status.json
+- type: ErrorCatalog
+  url: errors/xquik-api-problem-types.yml
+- type: Conformance
+  url: conformance/xquik-api-conformance.yml
+- type: LLMsTxt
+  url: llms/xquik-api-llms.txt
+- type: SecurityTxt
+  url: well-known/xquik-api-security.txt
+- type: SecurityTxt
+  url: well-known/xquik-api-dashboard-security.txt
+- type: Hosts
+  url: hosts/xquik-api-hosts.yml
+- type: IntegrationEdges
+  url: integrations/xquik-api-integration-edges.yml
+- type: Vendors
+  url: vendors/xquik-api-vendors.yml
+- type: CapabilityMap
+  url: capabilities/xquik-api-capability-edges.yml
+  name: Xquik Business Capability Map
+- type: VulnerabilityDisclosure
+  url: security/xquik-api-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/xquik-api-domain-security.yml
+- type: Authentication
+  url: authentication/xquik-api-authentication.yml
+- type: Website
+  url: https://xquik.com/en
+- type: APIsJSON
+  url: https://xquik.com/apis.yml
+- type: DeveloperPortal
+  url: https://docs.xquik.com
+- type: Documentation
+  url: https://docs.xquik.com
+- type: APIReference
+  url: https://docs.xquik.com/api-reference/overview
+- type: GettingStarted
+  url: https://docs.xquik.com/x-api-quickstart
+- type: Authentication
+  url: https://docs.xquik.com/api-reference/authentication
+- type: Idempotency
+  url: https://docs.xquik.com/api-reference/x-write/create-tweet
+- type: SDK
+  name: TypeScript SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-typescript
+- type: SDK
+  name: Python SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-python
+- type: SDK
+  name: Go SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-go
+- type: SDK
+  name: Ruby SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-ruby
+- type: SDK
+  name: Java SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-java
+- type: SDK
+  name: Kotlin SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-kotlin
+- type: SDK
+  name: C# SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-csharp
+- type: SDK
+  name: PHP SDK
+  url: https://github.com/Xquik-dev/x-twitter-scraper-php
+- type: CLI
+  url: https://github.com/Xquik-dev/x-twitter-scraper-cli
+- type: Sandbox
+  url: https://docs.xquik.com/mcp/tools
+- type: Postman
+  url: collections/xquik.postman_collection.json
+- type: MCPServer
+  url: mcp/xquik-mcp.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: Support
+  url: mailto:support@xquik.com
+- type: Plans
+  url: plans/xquik-plans.yml
+- type: Pricing
+  url: https://xquik.com/en#pricing
+- type: SignUp
+  url: https://dashboard.xquik.com/en/signup
+- type: Login
+  url: https://dashboard.xquik.com/en/login
+- type: TermsOfService
+  url: https://xquik.com/en/terms
+- type: PrivacyPolicy
+  url: https://xquik.com/en/privacy
+- type: FinOps
+  url: finops/xquik-finops.yml
+- type: Compliance
+  url: security/xquik-compliance.md
+- type: TrustCenter
+  url: security/xquik-trust-center.md
+- type: ChangeLog
+  url: https://docs.xquik.com/changelog
+- type: RateLimits
+  url: rate-limits/xquik-rate-limits.yml
+- type: Deprecation
+  url: lifecycle/xquik-deprecation-policy.md
+- type: Security
+  url: https://docs.xquik.com/security
+- type: Webhooks
+  url: https://docs.xquik.com/webhooks/overview
+- type: GitHubOrganization
+  url: https://github.com/Xquik-dev
+- type: Examples
+  url: https://docs.xquik.com/guides/workflows
+- type: TerraformProvider
+  url: https://github.com/Xquik-dev/terraform-provider-x-twitter-scraper
+- type: Postman
+  url: https://xquik.com/xquik.postman_collection.json
+- type: DataSubjectRequest
+  url: https://xquik.com/en/privacy#yourRights
+- type: RoadMap
+  url: roadmap/xquik-roadmap.md
+- type: ErrorCatalog
+  url: https://docs.xquik.com/guides/error-handling
+- type: WellKnown
+  url: well-known/xquik-well-known.yml
+- type: SecurityTxt
+  url: https://xquik.com/.well-known/security.txt
+- type: HTTPMessageSignatures
+  url: https://xquik.com/.well-known/http-message-signatures-directory
+- type: LLMsTxt
+  url: llms/xquik-llms.txt
+- type: AgentCard
+  url: a2a/xquik-api-a2a.yml
+- type: AgenticAccess
+  url: agentic-access/xquik-agentic-access.yml
+- type: SpectralRules
+  url: rules/xquik-rules.yml
+- type: Vocabulary
+  url: vocabulary/xquik-vocabulary.yml
+- type: Overlay
+  url: overlays/xquik-overlay.yaml
+- type: Conformance
+  url: conformance/xquik-conformance.yml
+- type: AsyncAPI
+  url: asyncapi/xquik-asyncapi.yaml
+- type: JSONLDContext
+  url: json-ld/xquik-context.jsonld
+- type: JSONSchema
+  url: json-schema/xquik-webhook-event.schema.json
+- type: JSONSchema
+  url: json-schema/xquik-webhook-endpoint.schema.json
+- type: Packages
+  url: packages/xquik-packages.yml
+- type: SDKs
+  url: packages/xquik-packages.yml
+- type: Conventions
+  url: conventions/xquik-conventions.yml
+- type: Idempotency
+  url: conventions/xquik-conventions.yml
+- type: ErrorCatalog
+  url: errors/xquik-error-codes.yml
+- type: DataModel
+  url: data-model/xquik-data-model.yml
+- type: ChangeLog
+  url: changelog/xquik-changelog.yml
+- type: CLI
+  url: cli/xquik-cli.yml
+- type: Sandbox
+  url: sandbox/xquik-sandbox.yml
+- type: OAuthScopes
+  url: scopes/xquik-scopes.yml
+- type: Lifecycle
+  url: lifecycle/xquik-lifecycle.yml
+- type: SecurityTxt
+  url: well-known/xquik-security.txt
+- type: UsageTerms
+  url: terms/xquik-api-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/xquik-api-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/xquik-api-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/xquik-api-ai-preferences.yml
+- type: DataLicense
+  url: data-license/xquik-api-data-license.yml
+apis:
+- aid: xquik-api:xquik-api-mcp-server
+  name: Xquik API MCP Server
+  image: https://xquik.com/logo-square.png
+  description: Hosted MCP server for the Xquik API with OAuth 2.1 and API-key access.
+  humanURL: https://docs.xquik.com/mcp/overview
+  baseURL: https://xquik.com/mcp
+  tags:
+  - MCP
+  - Agents
+  - Automation
+  tags_raw:
+  - MCP
+  - agents
+  - automation
+  properties:
+  - type: MCPServer
+    url: mcp/xquik-mcp.yml
+  - type: ToolCrosswalk
+    url: mcp/xquik-tool-crosswalk.yml
+  - type: OAuthScopes
+    url: scopes/xquik-scopes.yml
+  - type: Authentication
+    url: https://xquik.com/auth.md
+- aid: xquik-api:xquik-docs-mcp-server
+  name: Xquik Docs MCP Server
+  image: https://xquik.com/logo-square.png
+  description: Read-only hosted MCP server for searching Xquik documentation.
+  humanURL: https://docs.xquik.com/mcp/overview
+  baseURL: https://docs.xquik.com/mcp
+  tags:
+  - MCP
+  - Documentation
+  - Agents
+  tags_raw:
+  - MCP
+  - documentation
+  - agents
+  properties:
+  - type: MCPServer
+    url: https://docs.xquik.com/mcp
+  - type: MCPServer
+    url: mcp/xquik-docs-mcp.yml
+  - type: Documentation
+    url: https://docs.xquik.com
+- aid: xquik-api:xquik-api-account-api
+  name: Xquik Account API
+  image: https://xquik.com/logo-square.png
+  description: Account info and settings
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Account
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-account-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-ignored-fields-notice-schema.json
+- aid: xquik-api:xquik-api-api-keys-api
+  name: Xquik API Keys API
+  image: https://xquik.com/logo-square.png
+  description: API key management (session auth only)
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - APIKeys
+  tags_raw:
+  - API Keys
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-api-keys-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-api-key-schema.json
+- aid: xquik-api:xquik-api-articles-api
+  name: Xquik Articles API
+  image: https://xquik.com/logo-square.png
+  description: Long-form X Article extraction
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Articles
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-articles-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-article-author-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-public-metadata-schema.json
+- aid: xquik-api:xquik-api-communities-api
+  name: Xquik Communities API
+  image: https://xquik.com/logo-square.png
+  description: X Community info, members, and tweets
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Community
+  tags_raw:
+  - Communities
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-communities-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-community-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-tweets-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-users-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-community-analytics-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-community-page-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-community-topic-schema.json
+- aid: xquik-api:xquik-api-composition-api
+  name: Xquik Composition API
+  image: https://xquik.com/logo-square.png
+  description: AI tweet composition, drafts, writing styles, and radar
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - COMPOSITION
+  tags_raw:
+  - Composition
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-composition-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-radar-item-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-compose-prepare-result-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-compose-refine-request-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-style-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-compose-score-result-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-compose-prepare-request-schema.json
+- aid: xquik-api:xquik-api-draws-api
+  name: Xquik Draws API
+  image: https://xquik.com/logo-square.png
+  description: Giveaway draws from tweet replies
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Draws
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-draws-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-draw-detail-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-draw-list-item-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-winner-schema.json
+- aid: xquik-api:xquik-api-events-api
+  name: Xquik Events API
+  image: https://xquik.com/logo-square.png
+  description: Activity events from monitored accounts
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Event
+  tags_raw:
+  - Events
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-events-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-event-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-event-detail-schema.json
+- aid: xquik-api:xquik-api-extractions-api
+  name: Xquik Extractions API
+  image: https://xquik.com/logo-square.png
+  description: Bulk data extraction (23 tool types)
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Extractions
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-extractions-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-extraction-request-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-extraction-result-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-extraction-job-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-extraction-estimate-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-extraction-tool-type-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-whole-number-schema.json
+- aid: xquik-api:xquik-api-guest-wallets-api
+  name: Xquik Guest Wallets API
+  image: https://xquik.com/logo-square.png
+  description: Accountless prepaid access for paid read endpoints
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Guest Wallets
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-guest-wallets-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-guest-wallet-status-response-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-guest-wallet-purchase-request-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-guest-wallet-topup-response-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-guest-wallet-create-response-schema.json
+- aid: xquik-api:xquik-api-lists-api
+  name: Xquik Lists API
+  image: https://xquik.com/logo-square.png
+  description: X List followers, members, and tweets
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - List
+  tags_raw:
+  - Lists
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-lists-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-tweets-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-xlist-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-lists-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-user-list-result-schema.json
+- aid: xquik-api:xquik-api-media-api
+  name: Xquik Media API
+  image: https://xquik.com/logo-square.png
+  description: Media upload and download
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Media
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-media-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-image-filter-summary-schema.json
+- aid: xquik-api:xquik-api-monitors-api
+  name: Xquik Monitors API
+  image: https://xquik.com/logo-square.png
+  description: X account monitoring with 1-second checks
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Monitors
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-monitors-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-post-monitor-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-monitor-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-keyword-monitor-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-post-monitor-metrics-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-post-event-type-array-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-event-type-array-schema.json
+- aid: xquik-api:xquik-api-subscribe-api
+  name: Xquik Subscribe API
+  image: https://xquik.com/logo-square.png
+  description: Subscription, billing, and credits
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Subscribe
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-subscribe-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-currency-schema.json
+- aid: xquik-api:xquik-api-support-api
+  name: Xquik Support API
+  image: https://xquik.com/logo-square.png
+  description: Support ticket management
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Support
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-support-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-support-attachment-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-support-receipt-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-support-multipart-submission-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-support-ticket-subject-submission-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-support-message-submission-schema.json
+- aid: xquik-api:xquik-api-agent-discovery-api
+  name: Xquik Agent Discovery API
+  image: https://xquik.com/logo-square.png
+  description: Public agent discovery, OAuth sign-in and documentation search. Agents can find Xquik on their own through llms.txt & an agent
+    card.
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Agent Discovery
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-agent-discovery-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-nlweb-ask-request-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-nlweb-answer-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-oauth-client-registration-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-oauth-client-registration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-agent-identity-registration-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-oauth-token-schema.json
+- aid: xquik-api:xquik-api-activity-api
+  name: Xquik Activity API
+  image: https://xquik.com/logo-square.png
+  description: Every activity keeps a full record you can fetch & export.
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Activity
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-activity-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-activity-record-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-activity-log-row-schema.json
+- aid: xquik-api:xquik-api-jobs-api
+  name: Xquik Jobs API
+  image: https://xquik.com/logo-square.png
+  description: Public X job listings, search and details
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Job
+  tags_raw:
+  - Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-jobs-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-job-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-jobs-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-job-locations-schema.json
+- aid: xquik-api:xquik-api-broadcasts-api
+  name: Xquik Broadcasts API
+  image: https://xquik.com/logo-square.png
+  description: X live video details, watch counts, and broadcaster
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Broadcast
+  tags_raw:
+  - Broadcasts
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-broadcasts-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-broadcast-schema.json
+- aid: xquik-api:xquik-api-community-notes-api
+  name: Xquik Community Notes API
+  image: https://xquik.com/logo-square.png
+  description: Community Notes contributors, their notes, ratings & deleted notes
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Community Notes
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-community-notes-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-community-notes-contributor-schema.json
+- aid: xquik-api:xquik-api-spaces-api
+  name: Xquik Spaces API
+  image: https://xquik.com/logo-square.png
+  description: X Space details, host, and speakers
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Spaces
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-spaces-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-space-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-page-next-step-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-next-cursor-schema.json
+- aid: xquik-api:xquik-api-sports-api
+  name: Xquik Sports API
+  image: https://xquik.com/logo-square.png
+  description: NFL & college football games, scoreboards, plays & box scores. Football games, plays, box scores, rosters, player props & game
+    posts.
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Sports
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-sports-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-sports-game-posts-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-football-scoreboard-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-sports-game-audience-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-football-plays-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-football-roster-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-football-box-score-schema.json
+- aid: xquik-api:xquik-api-analysis-api
+  name: Xquik Analysis API
+  image: https://xquik.com/logo-square.png
+  description: AI analysis of posts, at 2 credits per analyzed post. AI analysis bills only the posts it analyzed. AI answers carry probabilities,
+    confidence & a question version. AI analysis reads each post's images with its text, at no extra cost. Changes across analysis runs don't
+    flip on noise.
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Analysis
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-analysis-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-tweet-analysis-request-schema.json
+- aid: xquik-api:xquik-api-trends-api
+  name: Xquik Trends API
+  image: https://xquik.com/logo-square.png
+  description: Trending topics and hashtags by region
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Trends
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-trends-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-hashflag-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-trend-location-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-news-version-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-page-next-step-schema.json
+- aid: xquik-api:xquik-api-tweets-api
+  name: Xquik Tweets API
+  image: https://xquik.com/logo-square.png
+  description: Look up, search, and analyze individual tweets
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Tweets
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-tweets-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-tweets-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-tweet-replies-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-users-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-tweet-detail-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-tweet-insights-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-tweet-author-schema.json
+- aid: xquik-api:xquik-api-users-api
+  name: Xquik Users API
+  image: https://xquik.com/logo-square.png
+  description: Look up, search, and explore user profiles and relationships
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - User
+  tags_raw:
+  - Users
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-users-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-shadowban-report-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-user-profile-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-tweets-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-paginated-users-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-batch-users-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-user-insights-schema.json
+- aid: xquik-api:xquik-api-webhooks-api
+  name: Xquik Webhooks API
+  image: https://xquik.com/logo-square.png
+  description: Webhook endpoint management and delivery
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - Webhook
+  tags_raw:
+  - Webhooks
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-webhooks-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-webhook-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-delivery-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-webhook-event-type-array-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-event-type-array-schema.json
+- aid: xquik-api:xquik-api-x-accounts-api
+  name: Xquik X Accounts API
+  image: https://xquik.com/logo-square.png
+  description: Connected X account management
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - X Accounts
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-x-accounts-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-connection-link-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-detail-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-connection-challenge-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-sanitized-xaccount-schema.json
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-connection-attempt-failed-schema.json
+- aid: xquik-api:xquik-api-x-write-api
+  name: Xquik X Write API
+  image: https://xquik.com/logo-square.png
+  description: X write actions (tweets, likes, follows, DMs)
+  humanURL: https://docs.xquik.com/api-reference/overview
+  baseURL: https://xquik.com/api/v1
+  tags:
+  - X Write
+  properties:
+  - type: OpenAPI
+    url: openapi/xquik-api-x-write-api-openapi.yml
+  - type: OpenAPISource
+    url: https://xquik.com/openapi.yaml
+  - type: Documentation
+    url: https://docs.xquik.com
+  - type: APIReference
+    url: https://docs.xquik.com/api-reference/overview
+  - type: Authentication
+    url: https://docs.xquik.com/api-reference/authentication
+  - type: JSONSchema
+    url: json-schema/xquik-api-xaccount-body-schema.json
+x-provenance:
+  summary: Xquik authored these artifacts and publishes their live counterparts on xquik.com, docs.xquik.com, and the Xquik-dev GitHub organization.
+  provider_published: true
+  method: declared
+  validated_against_live_endpoint: true
+generated:
+  by: apis.io/add
+  model: claude-opus-4-8
+  confidence: 97
+  at: '2026-08-01T21:10:37.167Z'
+x-a2a:
+  verified: true
+  probed: '2026-09-26'
+  url: https://xquik.com/.well-known/agent-card.json
+  grade: flavored
+  protocol_version: '1.0'
+  control: 404
+x-enrichment:
+  date: '2026-12-03'
+  status: enriched
+  artifacts_added: 9
+  pass: local-v6

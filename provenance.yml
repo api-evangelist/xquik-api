@@ -11,9 +11,12 @@ artifacts:
   a2a/xquik-docs-agent-card.json:
     method: unknown
     evidence: no authorship recorded
-  agentic-access/xquik-agentic-access.yml:
+  agent-payments/xquik-api-agent-payments.yml:
     method: unknown
     evidence: no authorship recorded
+  agentic-access/xquik-agentic-access.yml:
+    method: searched
+    evidence: declared in the artifact
   ai-catalog/xquik-api-ai-catalog.json:
     method: unknown
     evidence: no authorship recorded
@@ -26,10 +29,16 @@ artifacts:
   asyncapi/xquik-asyncapi-provenance.yml:
     method: harvested
     evidence: declared in the artifact
+  asyncapi/xquik-asyncapi.provenance.txt:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/xquik-asyncapi.yaml:
     method: unknown
     evidence: no authorship recorded
   authentication/xquik-api-authentication.yml:
+    method: derived
+    evidence: declared in the artifact
+  billing-api/xquik-api-billing-api.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/xquik-api-capability-edges.yml:
@@ -56,20 +65,32 @@ artifacts:
   collections/xquik.postman_collection.json:
     method: derived
     evidence: openapi/xquik
+  conformance/xquik-api-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
   conformance/xquik-conformance.yml:
     method: unknown
     evidence: no authorship recorded
+  conventions/xquik-api-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
   conventions/xquik-conventions.yml:
     method: searched
     evidence: declared in the artifact
   data-license/xquik-api-data-license.yml:
     method: harvested
     evidence: declared in the artifact
+  data-model/xquik-api-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
   data-model/xquik-data-model.yml:
     method: derived
     evidence: declared in the artifact
   eligibility/xquik-api-eligibility.yml:
     method: harvested
+    evidence: declared in the artifact
+  errors/xquik-api-problem-types.yml:
+    method: derived
     evidence: declared in the artifact
   errors/xquik-error-codes.yml:
     method: derived
@@ -92,13 +113,295 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
+  hosts/xquik-api-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/xquik-api-integration-edges.yml:
+    method: searched
+    evidence: declared in the artifact
+  json-ld/xquik-api-context.jsonld:
     method: unknown
     evidence: no authorship recorded
   json-ld/xquik-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-activity-log-row-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-activity-record-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-agent-identity-registration-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-api-key-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-article-author-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-batch-users-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-broadcast-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-community-analytics-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-community-notes-contributor-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-community-page-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-community-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-community-topic-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-compose-prepare-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-compose-prepare-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-compose-refine-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-compose-score-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-currency-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-delivery-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-draw-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-draw-list-item-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-event-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-event-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-event-type-array-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-extraction-estimate-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-extraction-job-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-extraction-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-extraction-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-extraction-tool-type-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-football-box-score-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-football-plays-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-football-roster-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-football-scoreboard-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-guest-wallet-create-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-guest-wallet-purchase-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-guest-wallet-status-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-guest-wallet-topup-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-hashflag-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-ignored-fields-notice-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-image-filter-summary-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-job-locations-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-job-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-keyword-monitor-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-monitor-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-news-version-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-next-cursor-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-nlweb-answer-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-nlweb-ask-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-oauth-client-registration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-oauth-client-registration-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-oauth-token-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-page-next-step-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-paginated-jobs-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-paginated-lists-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-paginated-tweets-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-paginated-users-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-post-event-type-array-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-post-monitor-metrics-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-post-monitor-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-public-metadata-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-radar-item-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-sanitized-xaccount-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-shadowban-report-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-space-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-sports-game-audience-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-sports-game-posts-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-style-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-support-attachment-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-support-message-submission-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-support-multipart-submission-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-support-receipt-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-support-ticket-subject-submission-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-trend-location-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-tweet-analysis-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-tweet-author-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-tweet-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-tweet-insights-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-tweet-replies-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-user-insights-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-user-list-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-user-profile-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-webhook-event-type-array-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-webhook-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-whole-number-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-winner-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-body-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-connection-attempt-failed-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-connection-challenge-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-connection-link-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-detail-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xaccount-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/xquik-api-xlist-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/xquik-webhook-endpoint.schema.json:
@@ -110,7 +413,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -182,15 +485,30 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/xquik-deprecation-policy.md:
     method: unknown
     evidence: no authorship recorded
   lifecycle/xquik-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
+  llms/xquik-api-llms-provenance.yml:
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
+  llms/xquik-api-llms.txt:
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/xquik-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/xquik-api-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/xquik-docs-mcp-tools.json:
     method: unknown
     evidence: no authorship recorded
@@ -207,11 +525,24 @@ artifacts:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
+  openapi/_original/xquik-rest-api-openapi.provenance.txt:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
   openapi/_original/xquik-rest-api-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
   openapi/xquik-api-account-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-activity-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-agent-discovery-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-analysis-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-api-keys-api-openapi.yml:
@@ -220,7 +551,13 @@ artifacts:
   openapi/xquik-api-articles-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-broadcasts-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-communities-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-community-notes-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-composition-api-openapi.yml:
@@ -238,6 +575,9 @@ artifacts:
   openapi/xquik-api-guest-wallets-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-jobs-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-lists-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -245,6 +585,12 @@ artifacts:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-monitors-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-spaces-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/xquik-api-sports-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/xquik-api-subscribe-api-openapi.yml:
@@ -337,11 +683,17 @@ artifacts:
   packages/xquik-packages.yml:
     method: searched
     evidence: declared in the artifact
+  patterns/xquik-api-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/xquik-api-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
   plans/xquik-plans.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/xquik-api-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   privacy/xquik-api-privacy-policy.yml:
     method: harvested
@@ -352,6 +704,9 @@ artifacts:
   roadmap/xquik-roadmap.md:
     method: unknown
     evidence: no authorship recorded
+  rules/xquik-api-rules.yml:
+    method: generated
+    evidence: declared in the artifact
   rules/xquik-rules.yml:
     method: unknown
     evidence: no authorship recorded
@@ -388,9 +743,15 @@ artifacts:
   terms/xquik-api-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
-  vocabulary/xquik-vocabulary.yml:
+  vendors/xquik-api-vendors.yml:
     method: unknown
     evidence: no authorship recorded
+  vocabulary/xquik-api-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  vocabulary/xquik-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
   well-known/xquik-agent-index.json:
     method: unknown
     evidence: no authorship recorded
@@ -400,7 +761,55 @@ artifacts:
   well-known/xquik-ai-plugin.json:
     method: unknown
     evidence: no authorship recorded
+  well-known/xquik-api-agent-docs.yml:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-ai-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-api-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
   well-known/xquik-api-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-ai-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-api-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-http-message-signatures-directory.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-mcp-server-card.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-oauth-authorization-server.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-oauth-protected-resource.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-dashboard-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-http-message-signatures-directory.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-mcp-server-card.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-oauth-authorization-server.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-oauth-protected-resource.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/xquik-api-well-known.yml:
     method: unknown
     evidence: no authorship recorded
   well-known/xquik-http-message-signatures-directory.json:

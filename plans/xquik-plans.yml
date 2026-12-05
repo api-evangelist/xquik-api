@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://xquik.com/en#pricing
+name: Xquik API Plans
 sources:
 - https://xquik.com/en#pricing
 provenance:
@@ -71,7 +72,7 @@ plans:
   unit: credits
   included_quota: 666,666 credits
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid
